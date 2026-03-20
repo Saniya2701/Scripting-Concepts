@@ -1,0 +1,22 @@
+<html>
+<head>
+<title>else-if ladder</title>
+</head>
+<body>
+<script>
+let marks = parseInt(prompt("Enter marks"));
+if(marks>=75){
+document.write("A grade");
+}
+else-if(marks>=60){
+document.write("B Grade");
+}
+else-if(marks>=35){
+document.write("C Grade");
+}
+else{
+document.write("Fail");
+}
+</script>
+</body>
+</html>

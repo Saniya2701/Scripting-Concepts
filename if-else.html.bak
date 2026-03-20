@@ -1,0 +1,16 @@
+<html>
+<head>
+<title>Control statement</title>
+</head>
+<body>
+<script>
+let age = 23;
+if(age>=18){
+ document.write("eligible for vote");
+ }
+ else{
+ document.write("not eligible for vote");
+ }
+ </script>
+ </body>
+ </html>

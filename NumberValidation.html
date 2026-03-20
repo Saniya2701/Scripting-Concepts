@@ -1,0 +1,30 @@
+
+<html>
+<body>
+
+<h3>Number Validation</h3>
+
+<input type="text" id="num">
+<button onclick="checkNumber()">Submit</button>
+
+<p id="msg" style="color:black;"></p>
+
+
+<script>
+function checkNumber() {
+    var value = document.getElementById("num").value;
+
+    if (value == "") {
+        document.getElementById("msg").innerHTML = "Field cannot be empty";
+    }
+    else if (isNaN(value)) {
+        document.getElementById("msg").innerHTML = "Only numbers allowed";
+    }
+    else {
+        document.getElementById("msg").innerHTML = "Valid number";
+    }
+}
+</script>
+
+</body>
+</html>

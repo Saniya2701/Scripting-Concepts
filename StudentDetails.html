@@ -1,0 +1,32 @@
+
+<html>
+<head>Student Details : <br></head>
+<body>
+
+<script>
+class Student {
+    constructor(name, roll, marks) {
+        this.name = name;
+        this.roll = roll;
+        this.marks = marks;
+    }
+
+    display() {
+        document.write(
+            "Name: " + this.name + "<br>" +
+            "Roll No: " + this.roll + "<br>" +
+            "Marks: " + this.marks
+        );
+    }
+}
+
+let name = prompt("Enter student name");
+let roll = prompt("Enter roll number");
+let marks = prompt("Enter marks");
+
+let s = new Student(name, roll, marks);
+s.display();
+</script>
+
+</body>
+</html>

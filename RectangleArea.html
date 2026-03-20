@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>Area of Rectangle </head>
+<body>
+
+<script>
+class Rectangle {
+    constructor(l, w) {
+        this.length = l;
+        this.width = w;
+    }
+
+    area() {
+        return this.length * this.width;
+    }
+}
+
+let l = Number(prompt("Enter length"));
+let w = Number(prompt("Enter width"));
+
+let rect = new Rectangle(l, w);
+document.write("Area of Rectangle = " + rect.area());
+</script>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+<html>
+<head>
+<title>Event Mouse</title>
+
+</head>
+<body>
+
+<div id="box">Hover Over Me</div>
+
+<script>
+const box = document.getElementById("box");
+
+box.addEventListener("mouseover", () => {
+    box.style.backgroundColor = "blue";
+});
+
+box.addEventListener("mouseout", () => {
+    box.style.backgroundColor = "white";
+});
+</script>
+
+</body>
+</html>
